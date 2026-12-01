@@ -478,7 +478,10 @@ export default function ProductTable() {
                     ? "Available"
                     : selectedStatus === "OUT OF STOCK"
                       ? "OUT OF STOCK"
-                      : "UNAAvailable"}
+                      : selectedStatus === "UnAvailable"
+                        ? "UnAvailable"
+                        : selectedStatus
+                }
               </MenuButton>
               <MenuList
                 bg={menuBg}
@@ -495,7 +498,7 @@ export default function ProductTable() {
                   borderRadius="md"
                   onClick={() => setSelectedStatus("all")}
                 >
-                  All Statuses
+                  All Status
                 </MenuItem>
                 <MenuItem
                   bg="transparent"
