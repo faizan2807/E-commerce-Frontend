@@ -478,8 +478,8 @@ export default function ProductTable() {
                     ? "Available"
                     : selectedStatus === "OUT OF STOCK"
                       ? "Out Of Stock"
-                      : selectedStatus === "UnAvailable"
-                        ? "UnAvailable"
+                      : selectedStatus === "Unavailable"
+                        ? "Unavailable"
                         : selectedStatus
                 }
               </MenuButton>
@@ -523,9 +523,9 @@ export default function ProductTable() {
                   color="#FBBF24"
                   _hover={{ bg: "rgba(245, 158, 11, 0.15)" }}
                   borderRadius="md"
-                  onClick={() => setSelectedStatus("UnAvailable")}
+                  onClick={() => setSelectedStatus("Unavailable")}
                 >
-                  UnAvailable
+                  Unavailable
                 </MenuItem>
               </MenuList>
             </Menu>
